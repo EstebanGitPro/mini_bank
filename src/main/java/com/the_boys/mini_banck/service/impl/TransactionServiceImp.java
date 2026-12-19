@@ -39,7 +39,7 @@ public class TransactionServiceImp implements TransactionService {
 
     private void validateActive(Account account){
         if (account.getStatus() != AccountStatus.ACTIVE){
-            throw new BusinessRuleException("Account " + account.getAccountNumber() + "is not Active");
+            throw new BusinessRuleException("Account " +  account.getAccountNumber()+ "" + "is not Active");
         }
     }
 
